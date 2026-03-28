@@ -42,7 +42,9 @@ public final class Pageable implements Serializable {
      */
     public static final int MAX_PAGE_SIZE = 1000;
 
+    /** The current page number (0-based). */
     private final int pageNumber;
+    /** The number of items per page. */
     private final int pageSize;
 
     /**

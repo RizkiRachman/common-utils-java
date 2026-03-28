@@ -231,7 +231,7 @@ public final class StringUtils {
      * <p>Examples:</p>
      * <pre>
      * toSlug("Hello World")           // "hello-world"
-     * toSlug("Java & Spring!!!")      // "java-spring"
+     * toSlug("Java &amp; Spring!!!")      // "java-spring"
      * toSlug("  Multiple   Spaces  ") // "multiple-spaces"
      * toSlug(null)                    // ""
      * </pre>
@@ -489,8 +489,8 @@ public final class StringUtils {
      *
      * <p>Examples:</p>
      * <pre>
-     * stripHtml("<p>Hello</p>")      // "Hello"
-     * stripHtml("<script>alert(1)</script>") // ""
+     * stripHtml("&lt;p&gt;Hello&lt;/p&gt;")      // "Hello"
+     * stripHtml("&lt;script&gt;alert(1)&lt;/script&gt;") // ""
      * stripHtml(null)                 // null
      * </pre>
      *
@@ -512,12 +512,12 @@ public final class StringUtils {
     /**
      * Escapes HTML special characters to prevent XSS attacks.
      *
-     * <p>Converts: & < > " '</p>
+     * <p>Converts: &amp; &lt; &gt; &quot; &#39;</p>
      *
      * <p>Examples:</p>
      * <pre>
-     * escapeHtml("<script>")    // "&lt;script&gt;"
-     * escapeHtml("Tom & Jerry")  // "Tom &amp; Jerry"
+     * escapeHtml("&lt;script&gt;")    // "&amp;lt;script&amp;gt;"
+     * escapeHtml("Tom &amp; Jerry")  // "Tom &amp;amp; Jerry"
      * escapeHtml(null)          // null
      * </pre>
      *
