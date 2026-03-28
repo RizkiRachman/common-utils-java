@@ -42,9 +42,13 @@ public final class Page<T> implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
+    /** The content of this page. */
     private final List<T> content;
+    /** The total number of elements across all pages. */
     private final long totalElements;
+    /** The current page number (0-based). */
     private final int pageNumber;
+    /** The size of each page. */
     private final int pageSize;
 
     /**
